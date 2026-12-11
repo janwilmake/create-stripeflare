@@ -12,6 +12,8 @@ This is a [Stripeflare](https://github.com/janwilmake/stripeflare) Project for `
 
 - `wrangler dev` - Start local development server
 
+Payments and balances are in `stripeflare.ts`, a copy of [Stripeflare](https://github.com/janwilmake/stripeflare).
+
 ## Payment link configuration
 
 It is not possible to edit payment links config through the Stripe Dashboard (see [this post](https://x.com/janwilmake/status/1931336003068837919)) after creating the payment link programmatically, so if you want to change it, replace `env.STRIPE_PAYMENT_LINK` with a payment link you create yourself.

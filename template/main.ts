@@ -1,4 +1,4 @@
-import { withStripeflare, StripeUser, DORM } from "stripeflare";
+import { withStripeflare, StripeUser, DORM } from "./stripeflare";
 export { DORM };
 
 type Env = {};

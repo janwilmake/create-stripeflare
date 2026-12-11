@@ -1,7 +1,10 @@
 {
   "name": "{{name}}",
   "dependencies": {
-    "stripeflare": "^0.0.32"
+    "migratable-object": "0.0.12",
+    "multistub": "0.0.8",
+    "queryable-object": "0.0.21",
+    "stripe": "19.1.0"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20250606.0"
